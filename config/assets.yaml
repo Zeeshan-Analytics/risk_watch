@@ -1,0 +1,13 @@
+crypto:
+  - BTCUSDT
+  - ETHUSDT
+  - SOLUSDT
+
+macro:
+  - VIXCLS
+  - DEXUSEU
+
+equities:
+  - QQQ
+  - SPY
+  - GLD
